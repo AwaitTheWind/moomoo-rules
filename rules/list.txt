@@ -1,0 +1,6 @@
+# 富途 / Moomoo 分流规则
+# 当前交易仅适配 PC
+DOMAIN,funds.futuhn.com # 入金 | PC、iOS、Android必备
+DOMAIN,conf.futunn.com # 入金 | PC、iOS、Android必备
+DOMAIN-KEYWORD,futu # 交易 | PC必备
+PROCESS-NAME,FTNN.exe # 交易 | PC必备
